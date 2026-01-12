@@ -1,0 +1,408 @@
+ID,Name,Address,Phone Number,School,Rank,Date
+1,Casey Hernandez,337 Main St,555-387-8915,Roosevelt Middle School,Grey,2022-07-01
+1,Casey Hernandez,337 Main St,555-387-8915,Roosevelt Middle School,Grey,2022-09-20
+1,Casey Hernandez,337 Main St,555-387-8915,Roosevelt Middle School,Grey,2023-02-09
+1,Casey Hernandez,337 Main St,555-387-8915,Roosevelt Middle School,Grey,2024-10-30
+2,Morgan Jones,513 Oak Ave,555-689-8753,Jefferson Middle School,Grey,2020-02-18
+2,Morgan Jones,513 Oak Ave,555-689-8753,Jefferson Middle School,Green,2020-11-20
+2,Morgan Jones,513 Oak Ave,555-689-8753,Jefferson Middle School,Green,2022-04-07
+2,Morgan Jones,513 Oak Ave,555-689-8753,Jefferson Middle School,Green,2025-03-23
+3,Morgan Davis,365 Pine St,555-778-4037,Central Charter School,Grey,2020-03-21
+3,Morgan Davis,365 Pine St,555-778-4037,Central Charter School,Grey,2025-08-20
+3,Morgan Davis,365 Pine St,555-778-4037,Central Charter School,Grey,2025-11-12
+4,Jamie Martinez,228 Willow Dr,555-880-2521,Central Charter School,Grey,2021-11-08
+4,Jamie Martinez,228 Willow Dr,555-880-2521,Central Charter School,Grey,2022-06-09
+4,Jamie Martinez,228 Willow Dr,555-880-2521,Central Charter School,Green,2022-06-12
+4,Jamie Martinez,228 Willow Dr,555-880-2521,Central Charter School,Green,2023-08-01
+5,Riley Smith,481 Maple Rd,555-576-9853,Jefferson Middle School,Grey,2022-09-20
+6,Chris Rodriguez,961 Maple Rd,555-799-5230,Central Charter School,Grey,2021-03-30
+6,Chris Rodriguez,961 Maple Rd,555-799-5230,Central Charter School,Green,2022-07-15
+6,Chris Rodriguez,961 Maple Rd,555-799-5230,Central Charter School,Green,2023-02-23
+6,Chris Rodriguez,961 Maple Rd,555-799-5230,Central Charter School,Green,2024-09-04
+7,Avery Garcia,878 Main St,555-649-7955,Central Charter School,Grey,2021-06-22
+7,Avery Garcia,878 Main St,555-649-7955,Central Charter School,Grey,2022-04-26
+8,Avery Williams,670 Maple Rd,555-924-7381,Central Charter School,Grey,2023-09-26
+9,Morgan Garcia,653 Willow Dr,555-915-7371,Jefferson Middle School,Grey,2021-06-05
+9,Morgan Garcia,653 Willow Dr,555-915-7371,Jefferson Middle School,Grey,2021-12-09
+10,Jamie Smith,613 Main St,555-849-3676,Roosevelt Middle School,Grey,2021-06-15
+10,Jamie Smith,613 Main St,555-849-3676,Roosevelt Middle School,Green,2022-04-05
+11,Sam Miller,605 Oak Ave,555-775-5546,Jefferson Middle School,Grey,2020-02-10
+11,Sam Miller,605 Oak Ave,555-775-5546,Jefferson Middle School,Grey,2020-10-03
+11,Sam Miller,605 Oak Ave,555-775-5546,Jefferson Middle School,Grey,2021-07-26
+11,Sam Miller,605 Oak Ave,555-775-5546,Jefferson Middle School,Green,2025-10-14
+12,Taylor Rodriguez,550 Birch Way,555-706-6353,Lincoln Middle School,Grey,2021-07-03
+12,Taylor Rodriguez,550 Birch Way,555-706-6353,Lincoln Middle School,Grey,2024-06-21
+13,Jordan Davis,335 Main St,555-564-4836,Roosevelt Middle School,Grey,2024-12-16
+13,Jordan Davis,335 Main St,555-564-4836,Roosevelt Middle School,Green,2024-12-27
+13,Jordan Davis,335 Main St,555-564-4836,Roosevelt Middle School,Blue,2025-12-13
+14,Quinn Rodriguez,404 Birch Way,555-894-7861,Roosevelt Middle School,Grey,2021-01-30
+14,Quinn Rodriguez,404 Birch Way,555-894-7861,Roosevelt Middle School,Green,2024-03-15
+14,Quinn Rodriguez,404 Birch Way,555-894-7861,Roosevelt Middle School,Green,2025-07-18
+14,Quinn Rodriguez,404 Birch Way,555-894-7861,Roosevelt Middle School,Green,2025-11-22
+15,Jordan Davis,129 Cedar Ln,555-532-2601,Jefferson Middle School,Grey,2022-05-24
+15,Jordan Davis,129 Cedar Ln,555-532-2601,Jefferson Middle School,Green,2022-12-05
+15,Jordan Davis,129 Cedar Ln,555-532-2601,Jefferson Middle School,Blue,2023-01-25
+15,Jordan Davis,129 Cedar Ln,555-532-2601,Jefferson Middle School,Blue,2025-02-10
+16,Sam Rodriguez,929 Cedar Ln,555-217-4993,Central Charter School,Grey,2020-08-07
+16,Sam Rodriguez,929 Cedar Ln,555-217-4993,Central Charter School,Grey,2020-09-11
+16,Sam Rodriguez,929 Cedar Ln,555-217-4993,Central Charter School,Grey,2021-12-05
+16,Sam Rodriguez,929 Cedar Ln,555-217-4993,Central Charter School,Green,2023-07-09
+17,Parker Martinez,763 Willow Dr,555-267-3766,Roosevelt Middle School,Grey,2020-07-27
+17,Parker Martinez,763 Willow Dr,555-267-3766,Roosevelt Middle School,Grey,2022-04-22
+17,Parker Martinez,763 Willow Dr,555-267-3766,Roosevelt Middle School,Grey,2024-01-04
+18,Jordan Jones,671 Main St,555-625-9783,Lincoln Middle School,Grey,2025-11-25
+19,Logan Miller,370 Main St,555-322-6316,Central Charter School,Grey,2020-02-17
+19,Logan Miller,370 Main St,555-322-6316,Central Charter School,Grey,2021-10-21
+19,Logan Miller,370 Main St,555-322-6316,Central Charter School,Green,2024-05-16
+19,Logan Miller,370 Main St,555-322-6316,Central Charter School,Green,2024-11-20
+20,Avery Martinez,208 Main St,555-649-4536,Jefferson Middle School,Grey,2022-06-03
+20,Avery Martinez,208 Main St,555-649-4536,Jefferson Middle School,Grey,2023-02-21
+20,Avery Martinez,208 Main St,555-649-4536,Jefferson Middle School,Grey,2025-05-04
+21,Jamie Garcia,521 Cedar Ln,555-336-4322,Jefferson Middle School,Grey,2023-10-29
+21,Jamie Garcia,521 Cedar Ln,555-336-4322,Jefferson Middle School,Green,2024-05-18
+21,Jamie Garcia,521 Cedar Ln,555-336-4322,Jefferson Middle School,Green,2025-03-05
+21,Jamie Garcia,521 Cedar Ln,555-336-4322,Jefferson Middle School,Blue,2025-09-27
+22,Jamie Hernandez,607 Elm St,555-746-2676,Lincoln Middle School,Grey,2020-07-01
+22,Jamie Hernandez,607 Elm St,555-746-2676,Lincoln Middle School,Grey,2022-02-27
+23,Jamie Johnson,652 Main St,555-553-1027,Jefferson Middle School,Grey,2021-01-19
+23,Jamie Johnson,652 Main St,555-553-1027,Jefferson Middle School,Green,2021-01-20
+23,Jamie Johnson,652 Main St,555-553-1027,Jefferson Middle School,Green,2024-02-26
+23,Jamie Johnson,652 Main St,555-553-1027,Jefferson Middle School,Blue,2025-05-27
+24,Dylan Brown,967 Pine St,555-362-3279,Jefferson Middle School,Grey,2023-03-30
+24,Dylan Brown,967 Pine St,555-362-3279,Jefferson Middle School,Green,2025-07-02
+25,Dylan Jones,116 Main St,555-669-4546,Central Charter School,Grey,2021-02-06
+25,Dylan Jones,116 Main St,555-669-4546,Central Charter School,Grey,2022-06-16
+25,Dylan Jones,116 Main St,555-669-4546,Central Charter School,Green,2023-07-21
+25,Dylan Jones,116 Main St,555-669-4546,Central Charter School,Green,2024-09-01
+26,Dylan Garcia,541 Birch Way,555-845-6078,Roosevelt Middle School,Grey,2020-12-01
+26,Dylan Garcia,541 Birch Way,555-845-6078,Roosevelt Middle School,Grey,2021-10-21
+27,Quinn Hernandez,674 Elm St,555-473-4211,Jefferson Middle School,Grey,2021-08-10
+27,Quinn Hernandez,674 Elm St,555-473-4211,Jefferson Middle School,Grey,2022-07-04
+27,Quinn Hernandez,674 Elm St,555-473-4211,Jefferson Middle School,Grey,2025-02-08
+27,Quinn Hernandez,674 Elm St,555-473-4211,Jefferson Middle School,Grey,2025-09-10
+28,Jordan Martinez,471 Elm St,555-945-6698,Central Charter School,Grey,2020-12-06
+28,Jordan Martinez,471 Elm St,555-945-6698,Central Charter School,Grey,2024-02-04
+28,Jordan Martinez,471 Elm St,555-945-6698,Central Charter School,Grey,2025-11-16
+28,Jordan Martinez,471 Elm St,555-945-6698,Central Charter School,Grey,2025-12-24
+29,Casey Miller,937 Cedar Ln,555-721-9589,Washington Academy,Grey,2020-03-23
+29,Casey Miller,937 Cedar Ln,555-721-9589,Washington Academy,Green,2020-10-27
+29,Casey Miller,937 Cedar Ln,555-721-9589,Washington Academy,Green,2021-02-01
+29,Casey Miller,937 Cedar Ln,555-721-9589,Washington Academy,Blue,2025-03-31
+30,Chris Garcia,588 Willow Dr,555-594-5727,Roosevelt Middle School,Grey,2020-08-20
+30,Chris Garcia,588 Willow Dr,555-594-5727,Roosevelt Middle School,Grey,2021-12-08
+30,Chris Garcia,588 Willow Dr,555-594-5727,Roosevelt Middle School,Grey,2025-08-22
+30,Chris Garcia,588 Willow Dr,555-594-5727,Roosevelt Middle School,Grey,2025-10-09
+31,Jordan Rodriguez,900 Pine St,555-122-1221,Jefferson Middle School,Grey,2021-05-01
+31,Jordan Rodriguez,900 Pine St,555-122-1221,Jefferson Middle School,Grey,2021-06-13
+32,Avery Davis,689 Birch Way,555-416-9664,Jefferson Middle School,Grey,2020-03-19
+32,Avery Davis,689 Birch Way,555-416-9664,Jefferson Middle School,Grey,2020-03-20
+32,Avery Davis,689 Birch Way,555-416-9664,Jefferson Middle School,Grey,2021-06-04
+32,Avery Davis,689 Birch Way,555-416-9664,Jefferson Middle School,Grey,2022-11-24
+33,Jamie Martinez,320 Birch Way,555-131-7519,Jefferson Middle School,Grey,2022-10-19
+33,Jamie Martinez,320 Birch Way,555-131-7519,Jefferson Middle School,Green,2024-10-31
+33,Jamie Martinez,320 Birch Way,555-131-7519,Jefferson Middle School,Blue,2025-10-11
+34,Jamie Johnson,763 Elm St,555-252-8417,Roosevelt Middle School,Grey,2020-06-28
+34,Jamie Johnson,763 Elm St,555-252-8417,Roosevelt Middle School,Green,2021-04-03
+34,Jamie Johnson,763 Elm St,555-252-8417,Roosevelt Middle School,Blue,2023-03-03
+34,Jamie Johnson,763 Elm St,555-252-8417,Roosevelt Middle School,Black,2023-06-19
+35,Taylor Rodriguez,507 Maple Rd,555-641-1554,Washington Academy,Grey,2020-10-26
+35,Taylor Rodriguez,507 Maple Rd,555-641-1554,Washington Academy,Grey,2023-02-19
+35,Taylor Rodriguez,507 Maple Rd,555-641-1554,Washington Academy,Grey,2024-08-26
+35,Taylor Rodriguez,507 Maple Rd,555-641-1554,Washington Academy,Grey,2025-01-13
+36,Morgan Rodriguez,578 Cedar Ln,555-994-6084,Washington Academy,Grey,2022-06-25
+36,Morgan Rodriguez,578 Cedar Ln,555-994-6084,Washington Academy,Grey,2023-12-08
+37,Quinn Martinez,265 Elm St,555-846-4061,Central Charter School,Grey,2024-03-12
+38,Taylor Williams,546 Cedar Ln,555-338-8393,Jefferson Middle School,Grey,2020-05-05
+39,Dylan Hernandez,805 Maple Rd,555-118-9376,Central Charter School,Grey,2021-03-03
+39,Dylan Hernandez,805 Maple Rd,555-118-9376,Central Charter School,Green,2021-10-25
+39,Dylan Hernandez,805 Maple Rd,555-118-9376,Central Charter School,Blue,2022-01-21
+39,Dylan Hernandez,805 Maple Rd,555-118-9376,Central Charter School,Black,2023-10-13
+40,Avery Martinez,243 Main St,555-521-6809,Roosevelt Middle School,Grey,2021-08-10
+40,Avery Martinez,243 Main St,555-521-6809,Roosevelt Middle School,Grey,2022-04-28
+41,Sam Jones,806 Oak Ave,555-923-8444,Roosevelt Middle School,Grey,2022-03-24
+41,Sam Jones,806 Oak Ave,555-923-8444,Roosevelt Middle School,Grey,2023-04-24
+41,Sam Jones,806 Oak Ave,555-923-8444,Roosevelt Middle School,Grey,2025-07-25
+42,Logan Martinez,603 Birch Way,555-795-1547,Jefferson Middle School,Grey,2022-03-08
+42,Logan Martinez,603 Birch Way,555-795-1547,Jefferson Middle School,Grey,2024-04-27
+42,Logan Martinez,603 Birch Way,555-795-1547,Jefferson Middle School,Grey,2025-09-12
+42,Logan Martinez,603 Birch Way,555-795-1547,Jefferson Middle School,Grey,2025-10-09
+43,Dylan Jones,272 Elm St,555-551-3773,Roosevelt Middle School,Grey,2021-03-30
+44,Chris Williams,536 Maple Rd,555-982-7565,Roosevelt Middle School,Grey,2020-04-26
+44,Chris Williams,536 Maple Rd,555-982-7565,Roosevelt Middle School,Green,2024-12-05
+44,Chris Williams,536 Maple Rd,555-982-7565,Roosevelt Middle School,Blue,2025-01-08
+45,Taylor Johnson,734 Maple Rd,555-627-3855,Central Charter School,Grey,2020-08-05
+45,Taylor Johnson,734 Maple Rd,555-627-3855,Central Charter School,Grey,2023-02-25
+45,Taylor Johnson,734 Maple Rd,555-627-3855,Central Charter School,Grey,2024-11-09
+46,Avery Jones,149 Pine St,555-642-1143,Lincoln Middle School,Grey,2020-04-19
+46,Avery Jones,149 Pine St,555-642-1143,Lincoln Middle School,Grey,2023-03-07
+46,Avery Jones,149 Pine St,555-642-1143,Lincoln Middle School,Grey,2024-08-20
+47,Taylor Davis,915 Cedar Ln,555-180-2837,Jefferson Middle School,Grey,2020-12-27
+47,Taylor Davis,915 Cedar Ln,555-180-2837,Jefferson Middle School,Green,2022-04-01
+47,Taylor Davis,915 Cedar Ln,555-180-2837,Jefferson Middle School,Blue,2023-02-16
+48,Chris Hernandez,554 Birch Way,555-357-7156,Lincoln Middle School,Grey,2023-02-15
+48,Chris Hernandez,554 Birch Way,555-357-7156,Lincoln Middle School,Grey,2024-11-18
+48,Chris Hernandez,554 Birch Way,555-357-7156,Lincoln Middle School,Green,2025-12-23
+49,Casey Garcia,674 Willow Dr,555-960-2626,Lincoln Middle School,Grey,2020-10-02
+49,Casey Garcia,674 Willow Dr,555-960-2626,Lincoln Middle School,Grey,2022-04-15
+50,Riley Davis,590 Pine St,555-649-5700,Central Charter School,Grey,2020-03-07
+50,Riley Davis,590 Pine St,555-649-5700,Central Charter School,Grey,2022-04-06
+51,Taylor Martinez,661 Pine St,555-218-4832,Lincoln Middle School,Grey,2020-01-19
+51,Taylor Martinez,661 Pine St,555-218-4832,Lincoln Middle School,Grey,2023-05-07
+52,Avery Martinez,238 Pine St,555-454-7597,Central Charter School,Grey,2024-11-17
+52,Avery Martinez,238 Pine St,555-454-7597,Central Charter School,Grey,2025-05-23
+52,Avery Martinez,238 Pine St,555-454-7597,Central Charter School,Grey,2025-11-26
+53,Morgan Williams,685 Cedar Ln,555-256-8573,Central Charter School,Grey,2021-06-18
+53,Morgan Williams,685 Cedar Ln,555-256-8573,Central Charter School,Grey,2022-05-10
+53,Morgan Williams,685 Cedar Ln,555-256-8573,Central Charter School,Grey,2025-10-02
+54,Quinn Garcia,269 Elm St,555-172-5170,Roosevelt Middle School,Grey,2021-09-15
+54,Quinn Garcia,269 Elm St,555-172-5170,Roosevelt Middle School,Green,2024-02-19
+54,Quinn Garcia,269 Elm St,555-172-5170,Roosevelt Middle School,Blue,2024-09-01
+54,Quinn Garcia,269 Elm St,555-172-5170,Roosevelt Middle School,Blue,2025-04-07
+55,Parker Brown,923 Pine St,555-434-1920,Central Charter School,Grey,2020-03-22
+55,Parker Brown,923 Pine St,555-434-1920,Central Charter School,Grey,2021-09-22
+55,Parker Brown,923 Pine St,555-434-1920,Central Charter School,Grey,2024-04-17
+55,Parker Brown,923 Pine St,555-434-1920,Central Charter School,Grey,2025-06-28
+56,Taylor Smith,994 Cedar Ln,555-852-2581,Jefferson Middle School,Grey,2021-10-11
+56,Taylor Smith,994 Cedar Ln,555-852-2581,Jefferson Middle School,Green,2024-11-28
+56,Taylor Smith,994 Cedar Ln,555-852-2581,Jefferson Middle School,Blue,2025-12-18
+57,Sam Miller,180 Cedar Ln,555-120-9548,Washington Academy,Grey,2020-10-21
+58,Jamie Rodriguez,680 Pine St,555-942-6194,Jefferson Middle School,Grey,2020-10-25
+59,Jordan Miller,206 Maple Rd,555-293-3407,Jefferson Middle School,Grey,2020-10-17
+59,Jordan Miller,206 Maple Rd,555-293-3407,Jefferson Middle School,Grey,2021-05-25
+59,Jordan Miller,206 Maple Rd,555-293-3407,Jefferson Middle School,Grey,2023-05-13
+59,Jordan Miller,206 Maple Rd,555-293-3407,Jefferson Middle School,Grey,2025-07-02
+60,Logan Martinez,203 Cedar Ln,555-521-2285,Washington Academy,Grey,2024-07-29
+61,Logan Jones,909 Elm St,555-663-6917,Washington Academy,Grey,2020-03-07
+61,Logan Jones,909 Elm St,555-663-6917,Washington Academy,Grey,2022-05-13
+61,Logan Jones,909 Elm St,555-663-6917,Washington Academy,Grey,2022-06-13
+61,Logan Jones,909 Elm St,555-663-6917,Washington Academy,Grey,2025-01-02
+62,Sam Garcia,268 Cedar Ln,555-540-5890,Roosevelt Middle School,Grey,2025-12-09
+63,Dylan Rodriguez,772 Maple Rd,555-922-1291,Roosevelt Middle School,Grey,2021-06-14
+63,Dylan Rodriguez,772 Maple Rd,555-922-1291,Roosevelt Middle School,Green,2023-11-15
+63,Dylan Rodriguez,772 Maple Rd,555-922-1291,Roosevelt Middle School,Green,2024-02-04
+64,Riley Johnson,993 Elm St,555-104-7198,Roosevelt Middle School,Grey,2020-04-08
+64,Riley Johnson,993 Elm St,555-104-7198,Roosevelt Middle School,Grey,2023-11-11
+65,Casey Hernandez,491 Cedar Ln,555-941-2982,Washington Academy,Grey,2021-12-05
+65,Casey Hernandez,491 Cedar Ln,555-941-2982,Washington Academy,Green,2023-05-29
+66,Morgan Williams,720 Cedar Ln,555-189-2620,Central Charter School,Grey,2020-01-04
+66,Morgan Williams,720 Cedar Ln,555-189-2620,Central Charter School,Grey,2024-07-31
+67,Dylan Williams,473 Birch Way,555-165-7596,Roosevelt Middle School,Grey,2022-02-02
+67,Dylan Williams,473 Birch Way,555-165-7596,Roosevelt Middle School,Grey,2024-09-18
+67,Dylan Williams,473 Birch Way,555-165-7596,Roosevelt Middle School,Green,2025-08-10
+68,Jordan Martinez,919 Pine St,555-404-8441,Roosevelt Middle School,Grey,2020-03-26
+68,Jordan Martinez,919 Pine St,555-404-8441,Roosevelt Middle School,Green,2024-09-18
+68,Jordan Martinez,919 Pine St,555-404-8441,Roosevelt Middle School,Green,2024-12-15
+68,Jordan Martinez,919 Pine St,555-404-8441,Roosevelt Middle School,Blue,2025-01-13
+69,Riley Jones,401 Oak Ave,555-559-1212,Roosevelt Middle School,Grey,2020-11-06
+69,Riley Jones,401 Oak Ave,555-559-1212,Roosevelt Middle School,Grey,2021-12-17
+70,Quinn Smith,831 Maple Rd,555-126-5276,Roosevelt Middle School,Grey,2022-01-10
+70,Quinn Smith,831 Maple Rd,555-126-5276,Roosevelt Middle School,Grey,2024-02-28
+71,Alex Martinez,232 Main St,555-738-5838,Jefferson Middle School,Grey,2021-01-23
+72,Avery Hernandez,529 Oak Ave,555-378-5669,Jefferson Middle School,Grey,2024-03-12
+73,Parker Garcia,661 Maple Rd,555-486-5818,Central Charter School,Grey,2020-09-22
+73,Parker Garcia,661 Maple Rd,555-486-5818,Central Charter School,Grey,2021-05-16
+73,Parker Garcia,661 Maple Rd,555-486-5818,Central Charter School,Grey,2024-04-12
+73,Parker Garcia,661 Maple Rd,555-486-5818,Central Charter School,Grey,2025-09-01
+74,Alex Garcia,596 Main St,555-303-8473,Lincoln Middle School,Grey,2023-11-07
+74,Alex Garcia,596 Main St,555-303-8473,Lincoln Middle School,Green,2024-09-07
+75,Quinn Brown,732 Pine St,555-928-2295,Lincoln Middle School,Grey,2021-05-17
+75,Quinn Brown,732 Pine St,555-928-2295,Lincoln Middle School,Grey,2024-12-27
+76,Avery Hernandez,395 Willow Dr,555-107-1925,Roosevelt Middle School,Grey,2020-11-01
+76,Avery Hernandez,395 Willow Dr,555-107-1925,Roosevelt Middle School,Grey,2021-05-08
+76,Avery Hernandez,395 Willow Dr,555-107-1925,Roosevelt Middle School,Grey,2024-06-23
+77,Alex Smith,620 Oak Ave,555-872-7016,Washington Academy,Grey,2020-10-19
+77,Alex Smith,620 Oak Ave,555-872-7016,Washington Academy,Grey,2021-10-17
+77,Alex Smith,620 Oak Ave,555-872-7016,Washington Academy,Grey,2025-11-08
+78,Taylor Williams,603 Birch Way,555-621-8086,Roosevelt Middle School,Grey,2023-06-23
+79,Jordan Williams,430 Cedar Ln,555-182-5247,Washington Academy,Grey,2020-01-27
+79,Jordan Williams,430 Cedar Ln,555-182-5247,Washington Academy,Green,2020-11-12
+80,Chris Jones,996 Birch Way,555-753-8182,Jefferson Middle School,Grey,2020-03-31
+80,Chris Jones,996 Birch Way,555-753-8182,Jefferson Middle School,Grey,2023-04-03
+81,Jamie Johnson,534 Birch Way,555-668-9974,Roosevelt Middle School,Grey,2020-08-01
+81,Jamie Johnson,534 Birch Way,555-668-9974,Roosevelt Middle School,Green,2021-04-18
+81,Jamie Johnson,534 Birch Way,555-668-9974,Roosevelt Middle School,Blue,2022-03-25
+82,Chris Jones,599 Pine St,555-920-2431,Jefferson Middle School,Grey,2020-03-10
+83,Parker Martinez,210 Pine St,555-624-6637,Central Charter School,Grey,2020-07-05
+84,Casey Smith,733 Maple Rd,555-369-7189,Washington Academy,Grey,2020-01-18
+85,Parker Miller,690 Maple Rd,555-855-3094,Lincoln Middle School,Grey,2020-09-22
+85,Parker Miller,690 Maple Rd,555-855-3094,Lincoln Middle School,Grey,2020-10-22
+85,Parker Miller,690 Maple Rd,555-855-3094,Lincoln Middle School,Grey,2021-07-29
+85,Parker Miller,690 Maple Rd,555-855-3094,Lincoln Middle School,Green,2023-04-07
+86,Taylor Brown,624 Maple Rd,555-140-2762,Jefferson Middle School,Grey,2021-06-03
+86,Taylor Brown,624 Maple Rd,555-140-2762,Jefferson Middle School,Grey,2021-10-06
+86,Taylor Brown,624 Maple Rd,555-140-2762,Jefferson Middle School,Green,2023-08-23
+87,Avery Johnson,232 Maple Rd,555-975-7138,Central Charter School,Grey,2021-04-08
+88,Quinn Brown,148 Birch Way,555-437-5933,Roosevelt Middle School,Grey,2020-11-01
+89,Riley Johnson,421 Elm St,555-571-9011,Roosevelt Middle School,Grey,2023-04-10
+89,Riley Johnson,421 Elm St,555-571-9011,Roosevelt Middle School,Grey,2024-01-11
+89,Riley Johnson,421 Elm St,555-571-9011,Roosevelt Middle School,Grey,2025-06-10
+90,Dylan Davis,877 Cedar Ln,555-803-8867,Central Charter School,Grey,2020-06-24
+90,Dylan Davis,877 Cedar Ln,555-803-8867,Central Charter School,Grey,2025-01-16
+90,Dylan Davis,877 Cedar Ln,555-803-8867,Central Charter School,Grey,2025-03-31
+90,Dylan Davis,877 Cedar Ln,555-803-8867,Central Charter School,Green,2025-11-02
+91,Chris Davis,394 Willow Dr,555-622-7231,Roosevelt Middle School,Grey,2022-06-22
+92,Morgan Williams,677 Birch Way,555-438-1203,Jefferson Middle School,Grey,2021-06-03
+92,Morgan Williams,677 Birch Way,555-438-1203,Jefferson Middle School,Grey,2022-02-22
+92,Morgan Williams,677 Birch Way,555-438-1203,Jefferson Middle School,Green,2025-07-10
+93,Taylor Hernandez,884 Main St,555-797-2067,Jefferson Middle School,Grey,2020-05-25
+93,Taylor Hernandez,884 Main St,555-797-2067,Jefferson Middle School,Grey,2021-10-09
+93,Taylor Hernandez,884 Main St,555-797-2067,Jefferson Middle School,Grey,2022-02-24
+93,Taylor Hernandez,884 Main St,555-797-2067,Jefferson Middle School,Green,2024-11-05
+94,Avery Garcia,680 Cedar Ln,555-652-7576,Central Charter School,Grey,2020-05-08
+94,Avery Garcia,680 Cedar Ln,555-652-7576,Central Charter School,Grey,2023-01-11
+94,Avery Garcia,680 Cedar Ln,555-652-7576,Central Charter School,Grey,2023-08-06
+95,Riley Brown,151 Cedar Ln,555-676-1074,Washington Academy,Grey,2021-02-10
+95,Riley Brown,151 Cedar Ln,555-676-1074,Washington Academy,Grey,2022-09-04
+95,Riley Brown,151 Cedar Ln,555-676-1074,Washington Academy,Grey,2023-04-05
+96,Logan Williams,764 Willow Dr,555-711-2674,Jefferson Middle School,Grey,2020-01-20
+96,Logan Williams,764 Willow Dr,555-711-2674,Jefferson Middle School,Green,2021-02-04
+96,Logan Williams,764 Willow Dr,555-711-2674,Jefferson Middle School,Green,2021-03-04
+96,Logan Williams,764 Willow Dr,555-711-2674,Jefferson Middle School,Green,2022-04-30
+97,Riley Miller,874 Willow Dr,555-775-6468,Jefferson Middle School,Grey,2020-02-02
+97,Riley Miller,874 Willow Dr,555-775-6468,Jefferson Middle School,Grey,2022-12-02
+98,Casey Davis,899 Pine St,555-972-9293,Roosevelt Middle School,Grey,2020-02-23
+98,Casey Davis,899 Pine St,555-972-9293,Roosevelt Middle School,Grey,2023-04-02
+98,Casey Davis,899 Pine St,555-972-9293,Roosevelt Middle School,Grey,2025-04-19
+99,Casey Jones,162 Cedar Ln,555-508-5324,Roosevelt Middle School,Grey,2022-02-09
+99,Casey Jones,162 Cedar Ln,555-508-5324,Roosevelt Middle School,Grey,2022-03-05
+99,Casey Jones,162 Cedar Ln,555-508-5324,Roosevelt Middle School,Grey,2023-09-11
+99,Casey Jones,162 Cedar Ln,555-508-5324,Roosevelt Middle School,Grey,2023-12-07
+100,Chris Williams,196 Willow Dr,555-457-9078,Roosevelt Middle School,Grey,2021-10-18
+100,Chris Williams,196 Willow Dr,555-457-9078,Roosevelt Middle School,Grey,2022-06-11
+100,Chris Williams,196 Willow Dr,555-457-9078,Roosevelt Middle School,Grey,2022-08-08
+100,Chris Williams,196 Willow Dr,555-457-9078,Roosevelt Middle School,Grey,2024-09-26
+101,Parker Williams,604 Cedar Ln,555-162-4427,Washington Academy,Grey,2020-02-22
+101,Parker Williams,604 Cedar Ln,555-162-4427,Washington Academy,Grey,2025-01-17
+102,Sam Davis,967 Cedar Ln,555-888-6131,Roosevelt Middle School,Grey,2024-11-14
+102,Sam Davis,967 Cedar Ln,555-888-6131,Roosevelt Middle School,Grey,2024-12-06
+102,Sam Davis,967 Cedar Ln,555-888-6131,Roosevelt Middle School,Grey,2025-02-26
+103,Logan Jones,717 Main St,555-649-7623,Central Charter School,Grey,2022-09-24
+103,Logan Jones,717 Main St,555-649-7623,Central Charter School,Green,2022-10-09
+103,Logan Jones,717 Main St,555-649-7623,Central Charter School,Blue,2022-10-20
+103,Logan Jones,717 Main St,555-649-7623,Central Charter School,Black,2025-06-23
+104,Avery Brown,205 Maple Rd,555-687-9748,Roosevelt Middle School,Grey,2024-08-10
+105,Morgan Rodriguez,406 Elm St,555-721-6931,Jefferson Middle School,Grey,2023-11-06
+106,Casey Hernandez,833 Maple Rd,555-574-4621,Washington Academy,Grey,2024-07-30
+107,Logan Smith,879 Elm St,555-241-5539,Washington Academy,Grey,2022-07-13
+108,Riley Garcia,453 Cedar Ln,555-676-6090,Washington Academy,Grey,2022-08-29
+108,Riley Garcia,453 Cedar Ln,555-676-6090,Washington Academy,Grey,2024-03-06
+108,Riley Garcia,453 Cedar Ln,555-676-6090,Washington Academy,Grey,2025-11-17
+108,Riley Garcia,453 Cedar Ln,555-676-6090,Washington Academy,Grey,2025-12-27
+109,Riley Miller,517 Pine St,555-748-5778,Central Charter School,Grey,2023-06-29
+109,Riley Miller,517 Pine St,555-748-5778,Central Charter School,Grey,2023-09-29
+109,Riley Miller,517 Pine St,555-748-5778,Central Charter School,Grey,2024-08-18
+109,Riley Miller,517 Pine St,555-748-5778,Central Charter School,Grey,2025-09-26
+110,Morgan Williams,162 Maple Rd,555-720-7909,Roosevelt Middle School,Grey,2020-06-22
+110,Morgan Williams,162 Maple Rd,555-720-7909,Roosevelt Middle School,Grey,2020-12-01
+110,Morgan Williams,162 Maple Rd,555-720-7909,Roosevelt Middle School,Grey,2021-08-30
+111,Taylor Garcia,236 Willow Dr,555-875-9896,Central Charter School,Grey,2020-10-20
+111,Taylor Garcia,236 Willow Dr,555-875-9896,Central Charter School,Grey,2023-01-09
+112,Chris Rodriguez,837 Main St,555-418-1394,Roosevelt Middle School,Grey,2021-12-25
+112,Chris Rodriguez,837 Main St,555-418-1394,Roosevelt Middle School,Grey,2022-06-19
+112,Chris Rodriguez,837 Main St,555-418-1394,Roosevelt Middle School,Grey,2022-09-25
+113,Quinn Smith,778 Elm St,555-353-9154,Central Charter School,Grey,2024-08-21
+114,Riley Garcia,656 Maple Rd,555-390-6846,Roosevelt Middle School,Grey,2023-02-09
+114,Riley Garcia,656 Maple Rd,555-390-6846,Roosevelt Middle School,Grey,2023-03-31
+114,Riley Garcia,656 Maple Rd,555-390-6846,Roosevelt Middle School,Grey,2023-09-07
+114,Riley Garcia,656 Maple Rd,555-390-6846,Roosevelt Middle School,Grey,2024-12-27
+115,Morgan Hernandez,766 Elm St,555-938-8855,Jefferson Middle School,Grey,2023-04-28
+116,Alex Davis,255 Main St,555-807-7775,Lincoln Middle School,Grey,2020-12-10
+116,Alex Davis,255 Main St,555-807-7775,Lincoln Middle School,Grey,2021-04-25
+116,Alex Davis,255 Main St,555-807-7775,Lincoln Middle School,Grey,2021-06-26
+117,Logan Miller,572 Cedar Ln,555-778-2249,Washington Academy,Grey,2022-07-25
+117,Logan Miller,572 Cedar Ln,555-778-2249,Washington Academy,Green,2023-04-29
+117,Logan Miller,572 Cedar Ln,555-778-2249,Washington Academy,Blue,2024-03-12
+118,Jamie Brown,616 Elm St,555-546-8128,Roosevelt Middle School,Grey,2023-09-13
+118,Jamie Brown,616 Elm St,555-546-8128,Roosevelt Middle School,Green,2024-03-13
+119,Quinn Williams,787 Birch Way,555-459-8113,Washington Academy,Grey,2022-07-06
+119,Quinn Williams,787 Birch Way,555-459-8113,Washington Academy,Green,2023-10-02
+120,Sam Martinez,748 Willow Dr,555-313-9005,Roosevelt Middle School,Grey,2023-04-03
+120,Sam Martinez,748 Willow Dr,555-313-9005,Roosevelt Middle School,Grey,2024-01-20
+121,Taylor Rodriguez,653 Birch Way,555-871-6489,Washington Academy,Grey,2020-07-18
+121,Taylor Rodriguez,653 Birch Way,555-871-6489,Washington Academy,Green,2021-02-27
+121,Taylor Rodriguez,653 Birch Way,555-871-6489,Washington Academy,Green,2023-10-31
+121,Taylor Rodriguez,653 Birch Way,555-871-6489,Washington Academy,Green,2024-05-27
+122,Dylan Martinez,185 Cedar Ln,555-996-9914,Washington Academy,Grey,2020-10-17
+122,Dylan Martinez,185 Cedar Ln,555-996-9914,Washington Academy,Green,2020-10-21
+122,Dylan Martinez,185 Cedar Ln,555-996-9914,Washington Academy,Green,2023-11-29
+122,Dylan Martinez,185 Cedar Ln,555-996-9914,Washington Academy,Green,2024-01-23
+123,Avery Brown,204 Cedar Ln,555-577-8101,Jefferson Middle School,Grey,2020-10-27
+123,Avery Brown,204 Cedar Ln,555-577-8101,Jefferson Middle School,Grey,2020-12-29
+123,Avery Brown,204 Cedar Ln,555-577-8101,Jefferson Middle School,Grey,2021-07-19
+123,Avery Brown,204 Cedar Ln,555-577-8101,Jefferson Middle School,Grey,2023-08-10
+124,Jordan Davis,296 Cedar Ln,555-543-9036,Central Charter School,Grey,2020-09-16
+124,Jordan Davis,296 Cedar Ln,555-543-9036,Central Charter School,Grey,2022-05-29
+124,Jordan Davis,296 Cedar Ln,555-543-9036,Central Charter School,Grey,2025-04-09
+125,Dylan Jones,885 Oak Ave,555-397-6107,Roosevelt Middle School,Grey,2023-08-18
+125,Dylan Jones,885 Oak Ave,555-397-6107,Roosevelt Middle School,Green,2023-09-28
+125,Dylan Jones,885 Oak Ave,555-397-6107,Roosevelt Middle School,Green,2024-04-08
+126,Avery Jones,845 Cedar Ln,555-506-9341,Central Charter School,Grey,2021-05-25
+126,Avery Jones,845 Cedar Ln,555-506-9341,Central Charter School,Grey,2022-06-04
+126,Avery Jones,845 Cedar Ln,555-506-9341,Central Charter School,Grey,2024-12-20
+127,Alex Martinez,760 Birch Way,555-399-6321,Central Charter School,Grey,2021-06-27
+128,Sam Davis,341 Oak Ave,555-358-2731,Lincoln Middle School,Grey,2021-12-26
+128,Sam Davis,341 Oak Ave,555-358-2731,Lincoln Middle School,Green,2023-02-12
+128,Sam Davis,341 Oak Ave,555-358-2731,Lincoln Middle School,Blue,2023-06-04
+128,Sam Davis,341 Oak Ave,555-358-2731,Lincoln Middle School,Blue,2025-10-11
+129,Jamie Rodriguez,761 Willow Dr,555-243-8362,Central Charter School,Grey,2021-12-24
+129,Jamie Rodriguez,761 Willow Dr,555-243-8362,Central Charter School,Grey,2023-07-11
+130,Taylor Garcia,151 Maple Rd,555-204-2039,Central Charter School,Grey,2022-09-01
+130,Taylor Garcia,151 Maple Rd,555-204-2039,Central Charter School,Green,2023-12-17
+130,Taylor Garcia,151 Maple Rd,555-204-2039,Central Charter School,Green,2025-11-13
+131,Riley Johnson,119 Elm St,555-930-6330,Lincoln Middle School,Grey,2024-03-10
+131,Riley Johnson,119 Elm St,555-930-6330,Lincoln Middle School,Grey,2025-11-17
+132,Jamie Jones,560 Oak Ave,555-752-8500,Jefferson Middle School,Grey,2023-07-21
+132,Jamie Jones,560 Oak Ave,555-752-8500,Jefferson Middle School,Grey,2025-03-29
+132,Jamie Jones,560 Oak Ave,555-752-8500,Jefferson Middle School,Green,2025-04-25
+133,Chris Brown,436 Pine St,555-323-4732,Roosevelt Middle School,Grey,2020-03-07
+133,Chris Brown,436 Pine St,555-323-4732,Roosevelt Middle School,Green,2021-12-28
+133,Chris Brown,436 Pine St,555-323-4732,Roosevelt Middle School,Blue,2024-11-04
+133,Chris Brown,436 Pine St,555-323-4732,Roosevelt Middle School,Blue,2024-11-28
+134,Dylan Hernandez,856 Main St,555-733-4262,Central Charter School,Grey,2023-06-22
+134,Dylan Hernandez,856 Main St,555-733-4262,Central Charter School,Grey,2024-05-11
+134,Dylan Hernandez,856 Main St,555-733-4262,Central Charter School,Grey,2024-07-14
+134,Dylan Hernandez,856 Main St,555-733-4262,Central Charter School,Green,2025-06-13
+135,Riley Rodriguez,380 Oak Ave,555-890-2118,Roosevelt Middle School,Grey,2022-12-04
+136,Quinn Hernandez,732 Main St,555-271-6479,Lincoln Middle School,Grey,2023-03-11
+137,Alex Garcia,446 Pine St,555-738-5139,Central Charter School,Grey,2023-07-19
+137,Alex Garcia,446 Pine St,555-738-5139,Central Charter School,Green,2025-05-08
+138,Avery Hernandez,698 Cedar Ln,555-771-4696,Lincoln Middle School,Grey,2020-02-04
+138,Avery Hernandez,698 Cedar Ln,555-771-4696,Lincoln Middle School,Grey,2023-04-19
+139,Casey Williams,259 Willow Dr,555-402-7220,Washington Academy,Grey,2021-04-25
+139,Casey Williams,259 Willow Dr,555-402-7220,Washington Academy,Grey,2022-09-27
+139,Casey Williams,259 Willow Dr,555-402-7220,Washington Academy,Grey,2023-07-01
+139,Casey Williams,259 Willow Dr,555-402-7220,Washington Academy,Grey,2025-02-10
+140,Chris Davis,444 Willow Dr,555-895-8208,Lincoln Middle School,Grey,2021-07-03
+140,Chris Davis,444 Willow Dr,555-895-8208,Lincoln Middle School,Grey,2021-07-20
+140,Chris Davis,444 Willow Dr,555-895-8208,Lincoln Middle School,Grey,2022-01-27
+140,Chris Davis,444 Willow Dr,555-895-8208,Lincoln Middle School,Green,2022-06-04
+141,Riley Davis,231 Oak Ave,555-284-2258,Jefferson Middle School,Grey,2023-06-05
+141,Riley Davis,231 Oak Ave,555-284-2258,Jefferson Middle School,Grey,2024-11-16
+142,Casey Davis,525 Elm St,555-883-5012,Washington Academy,Grey,2021-05-15
+142,Casey Davis,525 Elm St,555-883-5012,Washington Academy,Grey,2022-05-10
+142,Casey Davis,525 Elm St,555-883-5012,Washington Academy,Grey,2022-12-31
+142,Casey Davis,525 Elm St,555-883-5012,Washington Academy,Grey,2025-12-08
+143,Quinn Martinez,717 Main St,555-520-8421,Jefferson Middle School,Grey,2020-05-26
+143,Quinn Martinez,717 Main St,555-520-8421,Jefferson Middle School,Grey,2022-08-13
+143,Quinn Martinez,717 Main St,555-520-8421,Jefferson Middle School,Grey,2024-07-08
+144,Quinn Brown,652 Birch Way,555-930-3685,Lincoln Middle School,Grey,2021-09-09
+144,Quinn Brown,652 Birch Way,555-930-3685,Lincoln Middle School,Grey,2023-03-08
+144,Quinn Brown,652 Birch Way,555-930-3685,Lincoln Middle School,Grey,2023-08-23
+144,Quinn Brown,652 Birch Way,555-930-3685,Lincoln Middle School,Grey,2024-01-09
+145,Avery Miller,729 Elm St,555-735-6115,Lincoln Middle School,Grey,2022-05-03
+145,Avery Miller,729 Elm St,555-735-6115,Lincoln Middle School,Grey,2023-06-28
+145,Avery Miller,729 Elm St,555-735-6115,Lincoln Middle School,Grey,2025-11-22
+146,Dylan Jones,707 Birch Way,555-868-1322,Washington Academy,Grey,2020-06-25
+146,Dylan Jones,707 Birch Way,555-868-1322,Washington Academy,Grey,2022-11-07
+146,Dylan Jones,707 Birch Way,555-868-1322,Washington Academy,Grey,2024-11-28
+146,Dylan Jones,707 Birch Way,555-868-1322,Washington Academy,Grey,2025-04-25
+147,Sam Martinez,422 Main St,555-833-2452,Central Charter School,Grey,2022-07-04
+147,Sam Martinez,422 Main St,555-833-2452,Central Charter School,Green,2025-05-28
+148,Parker Williams,768 Pine St,555-213-5597,Lincoln Middle School,Grey,2020-02-03
+148,Parker Williams,768 Pine St,555-213-5597,Lincoln Middle School,Green,2023-05-23
+148,Parker Williams,768 Pine St,555-213-5597,Lincoln Middle School,Blue,2025-03-14
+149,Quinn Davis,903 Cedar Ln,555-692-5650,Central Charter School,Grey,2020-06-08
+149,Quinn Davis,903 Cedar Ln,555-692-5650,Central Charter School,Grey,2021-03-11
+149,Quinn Davis,903 Cedar Ln,555-692-5650,Central Charter School,Green,2022-05-24
+149,Quinn Davis,903 Cedar Ln,555-692-5650,Central Charter School,Blue,2022-10-14
+150,Sam Davis,412 Willow Dr,555-575-4353,Lincoln Middle School,Grey,2025-07-18
